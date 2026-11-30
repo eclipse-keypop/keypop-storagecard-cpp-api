@@ -1,0 +1,5 @@
+<map id="keypop::storagecard::SCInvalidCardResponseException" name="keypop::storagecard::SCInvalidCardResponseException">
+<area shape="rect" id="node1" title="Indicates that a command returned an unexpected or invalid status while interacting with the StorageC..." alt="" coords="95,95,320,136"/>
+<area shape="rect" id="node2" title=" " alt="" coords="5,13,207,39"/>
+<area shape="rect" id="node3" href="$classkeypop_1_1storagecard_1_1_storage_card_exception.html" title="Interface for exceptions occurring during the execution of a command on a StorageCard." alt="" coords="231,5,387,47"/>
+</map>

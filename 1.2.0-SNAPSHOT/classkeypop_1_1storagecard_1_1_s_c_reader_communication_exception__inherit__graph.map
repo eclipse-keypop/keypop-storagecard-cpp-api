@@ -1,0 +1,5 @@
+<map id="keypop::storagecard::SCReaderCommunicationException" name="keypop::storagecard::SCReaderCommunicationException">
+<area shape="rect" id="node1" title="Indicates an input/output error that occurred while communicating with the card reader." alt="" coords="96,95,329,136"/>
+<area shape="rect" id="node2" title=" " alt="" coords="5,13,215,39"/>
+<area shape="rect" id="node3" href="$classkeypop_1_1storagecard_1_1_storage_card_exception.html" title="Interface for exceptions occurring during the execution of a command on a StorageCard." alt="" coords="239,5,395,47"/>
+</map>
